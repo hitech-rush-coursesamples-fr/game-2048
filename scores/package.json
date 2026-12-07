@@ -1,0 +1,14 @@
+{
+  "name": "game-2048-scores",
+  "version": "1.0.0",
+  "description": "Serveur des records du jeu 2048 : HTTP sur le port 3000, records stockés dans Redis",
+  "license": "MIT",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

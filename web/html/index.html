@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Le jeu 2048 dans le navigateur, avec un tableau des records commun">
+  <title>2048 avec tableau des records</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="game">
+      <header class="top">
+        <h1>2048</h1>
+        <div class="box">Score <b id="score">0</b></div>
+        <button id="new" type="button">Nouvelle partie</button>
+      </header>
+      <div id="board" class="board"></div>
+      <p id="msg" class="msg">Les flèches du clavier ou un glissement du doigt déplacent les tuiles. Les nombres identiques s'additionnent — atteignez 2048 !</p>
+      <form id="save" class="save" hidden>
+        <p id="over">Partie terminée</p>
+        <input id="name" maxlength="20" placeholder="Votre nom" autocomplete="nickname" required>
+        <button type="submit">Enregistrer le record</button>
+      </form>
+    </section>
+    <aside class="records">
+      <h2>Tableau des records</h2>
+      <p class="small">Le meilleur résultat de chaque joueur, les dix premières places.</p>
+      <ol id="top"></ol>
+      <p id="status" class="status"></p>
+    </aside>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
